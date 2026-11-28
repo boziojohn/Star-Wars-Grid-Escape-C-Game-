@@ -11,4 +11,4 @@ Bring the Star Wars opening crawl to your terminal! This C program animates the 
 ## Usage
 Compile the program using:
 ```bash
-gcc -o starwars main.c
+gcc -o project1 project1.c
